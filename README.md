@@ -18,6 +18,7 @@ A modern, responsive landing page template built with Nuxt.js, Vue.js, Tailwind 
 - Styled with Tailwind CSS v4
 - Built with [Shadcn Vue UI](https://www.shadcn-vue.com)
 - Dark mode support
+- [Figma template](https://www.figma.com/community/file/1230604708032389430)
 
 ## Getting Started
 
